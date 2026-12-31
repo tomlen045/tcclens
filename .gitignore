@@ -1,0 +1,6 @@
+# 排版产物不入仓（公众号 HTML + 渲染脚本自用素材）
+*-article.html
+shots_src/
+*.pyc
+__pycache__/
+.DS_Store
