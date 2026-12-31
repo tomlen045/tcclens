@@ -130,9 +130,9 @@ def shot1_audit():
         render_grouped_line(d, y, clip(raw.strip(), 96), 14)
         y += 21
     y += 6
-    # Hermes 现场（原文行 48-49）
+    # Hermes 现场（原文行 48-49）；家目录脱敏为 ~/（发布图不带真实用户路径）
     for raw in lines[47:49]:
-        put_line(d, 40, y, clip(raw.strip(), 100), 14)
+        put_line(d, 40, y, clip(raw.strip().replace("/Users/len", "~"), 100), 14)
         y += 21
     y += 6
     put(d, 40, y, [(clip(lines[70].strip(), 100), RED)], 14)
